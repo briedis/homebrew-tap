@@ -1,6 +1,6 @@
 cask "deeraw" do
-  version "0.10.6"
-  sha256 "1e609abed930059a47efd65826e7e84b822920d9146a03816ecc8c1acc8fee79"
+  version "0.10.7"
+  sha256 "abb3397157474de0bd0fe150aa815f124257515ce3fdb0c36ec278ee56e2fbd3"
 
   url "https://github.com/briedis/deeraw/releases/download/v#{version}/deeraw-macos-universal.zip"
   name "Deeraw"
